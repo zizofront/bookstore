@@ -1,0 +1,26 @@
+{
+  "name": "bookstore",
+  "version": "1.0.0",
+  "description": "app for book store online",
+  "repository": {"url": "https://github.com/zizofront/bookstore.git"},
+  "keywords": [
+    "ejs",
+    "backend",
+    "express"
+  ],
+  "license": "ISC",
+  "author": "ziad",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "nodemon index.js"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  },
+  "dependencies": {
+    "dotenv": "^17.3.1",
+    "ejs": "^5.0.1",
+    "express": "^5.2.1"
+  }
+}
